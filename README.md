@@ -2,7 +2,7 @@
 
 [Visual Search of an image Collection (PDF)](Visual%20Search$20of%20an%20image%20Collection.pdf)
 
-############################################################################################################################################################################
+########################################################################################################################################################################
 ## README
 
 ## The file 'cvpr_visualsearch.py' will act as the main script of all the codes
@@ -13,4 +13,4 @@
 ## 5. mean_pr_over_all() computes the main metrics I use to experiement different descriptors, which are mean average precision, mean precision and mean recall. Also plots PR curve
 ## 6. Optional, run_single_query_by_name() and display_images() lets you display top 15 images for a single query, only need to enter query mat file name
 
-####################################################################################################################################################################################
+#########################################################################################################################################################################
