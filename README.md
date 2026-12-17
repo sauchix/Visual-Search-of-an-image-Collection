@@ -1,6 +1,6 @@
 ## Link to report PDF
 
-[Visual Search of an Image Collection (PDF)](Visual%20Search$20of%20an%20Image%20Collection.pdf)
+[Visual Search of an Image Collection (PDF)](Visual%20Search%20of%20an%20Image%20Collection.pdf)
 
 ########################################################################################################################################################################
 ## README
